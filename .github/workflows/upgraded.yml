@@ -1,4 +1,4 @@
-name: Aktualizuj plan i zastępstwa
+name: Lepsza naprawiona wersja
 
 on:
   schedule:
