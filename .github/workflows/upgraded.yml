@@ -1,0 +1,79 @@
+name: Aktualizuj plan i zastępstwa
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    concurrency:
+      group: planMarcinek-update
+      cancel-in-progress: false
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v7
+
+      - name: Ustaw Pythona
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Zainstaluj biblioteki
+        run: python -m pip install -r requirements.txt
+
+      - name: Sprawdź zmianę obowiązywania planu
+        run: python update_plan.py
+
+      - name: Pobierz zastępstwa dla bieżącego tygodnia
+        run: python zastepstwa.py
+
+      - name: Zapisz dane
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Brak zmian danych."
+          else
+            git commit -m "Automatyczna aktualizacja planu i zastępstw"
+            git push
+          fi
+
+      - name: Przygotuj stronę
+        run: |
+          mkdir -p _site
+          cp index.html style.css script.js planMarcinek.png _site/
+          cp -R data _site/data
+
+      - name: Prześlij stronę
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: planMarcinek-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Opublikuj stronę
+        id: deployment
+        uses: actions/deploy-pages@v5
