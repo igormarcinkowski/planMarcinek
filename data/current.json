@@ -1,11 +1,13 @@
 {
   "base": "base.json",
-  "week": 7,
+  "week": 12,
   "substitutionFiles": [
-    "tydzien_7/zastepstwa-2026-10-12.json"
+    "tydzien_12/zastepstwa-2026-11-16.json",
+    "tydzien_12/zastepstwa-2026-11-17.json",
+    "tydzien_12/zastepstwa-2026-11-18.json"
   ],
   "metadata": {
-    "substitutionsDate": "2026-10-12",
-    "substitutionsUpdatedAt": "2026-10-11T21:54+02:00"
+    "substitutionsDate": "2026-11-18",
+    "substitutionsUpdatedAt": "2026-11-18T11:02+01:00"
   }
 }
