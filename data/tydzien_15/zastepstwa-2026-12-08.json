@@ -1,0 +1,346 @@
+[
+  [
+    "Marcin Chabowski",
+    "0",
+    "5 D(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Marcin Chabowski",
+    "1",
+    "5 D(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Marcin Chabowski",
+    "2",
+    "5 D(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Marcin Chabowski",
+    "3",
+    "5 D(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Marcin Chabowski",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "4",
+    "5 H",
+    "108",
+    "A. Dembczyńska",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "5",
+    "5 H",
+    "108",
+    "A. Dembczyńska",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "8",
+    "4 E",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Janka",
+    "7",
+    "2 F(1)",
+    "301",
+    "W. Korput",
+    "j.angielski; za nieobecny oddział"
+  ],
+  [
+    "Tomasz Janka",
+    "8",
+    "2 A(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Janka",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Korytek",
+    "5",
+    "4 J",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Korytek",
+    "6",
+    "4 J",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Korytek",
+    "7",
+    "5 J(2)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Korytek",
+    "8",
+    "5 J(2)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Korytek",
+    "9",
+    "3 H(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Korytek",
+    "10",
+    "3 H(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Korytek",
+    "11",
+    "3 H(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Korytek",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Izabela Kowalska",
+    "6",
+    "1 B(2)",
+    "pc2",
+    "S. Sidor",
+    "informatyka"
+  ],
+  [
+    "Izabela Kowalska",
+    "7",
+    "4 A(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Izabela Kowalska",
+    "8",
+    "3 D(1)",
+    "104",
+    "W. Korput",
+    "j.angielski, za nieobecny oddział"
+  ],
+  [
+    "Izabela Kowalska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Informatyka1 Vacat",
+    "6",
+    "1 A",
+    "108",
+    "A. Dembczyńska",
+    "brak"
+  ],
+  [
+    "Informatyka1 Vacat",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "techniczny Vacat tech",
+    "9",
+    "3 A(2)",
+    "221",
+    "M. Bzdawka",
+    "brak"
+  ],
+  [
+    "techniczny Vacat tech",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Dagmara Wróblewska",
+    "2",
+    "2 F",
+    "109",
+    "M. Rybacka",
+    "za ostatnią lekcję"
+  ],
+  [
+    "Dagmara Wróblewska",
+    "3",
+    "5 F(1)",
+    "Hala2",
+    "R. Borowczyk",
+    "wf, za nieobecny oddział"
+  ],
+  [
+    "Dagmara Wróblewska",
+    "4",
+    "5 F(1)",
+    "Hala2",
+    "P. Kulpa",
+    "j.polski; za nieobecny oddział"
+  ],
+  [
+    "Dagmara Wróblewska",
+    "5",
+    "1 H",
+    "111",
+    "P. Kulpa",
+    "j.polski, za nieobecny oddział"
+  ],
+  [
+    "Dagmara Wróblewska",
+    "6",
+    "1 D",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Dagmara Wróblewska",
+    "7",
+    "1 D",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Dagmara Wróblewska",
+    "9",
+    "5 I(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Dagmara Wróblewska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Małgorzata Zelek",
+    "1",
+    "2 H",
+    "107",
+    "M. Geruzel",
+    "za pierwszą lekcję, oddział przychodzi później (za nieobecny oddział)"
+  ],
+  [
+    "Małgorzata Zelek",
+    "2",
+    "5 H",
+    "Hala4",
+    "M. Wojtecka-Ratajczak",
+    "wf teoria; za nieobecny oddział"
+  ],
+  [
+    "Małgorzata Zelek",
+    "4",
+    "4 J",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Małgorzata Zelek",
+    "5",
+    "2 F",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Małgorzata Zelek",
+    "6",
+    "5 J",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Małgorzata Zelek",
+    "7",
+    "2 D",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Małgorzata Zelek",
+    "8",
+    "1 D",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ]
+]
