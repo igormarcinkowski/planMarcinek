@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-15T16:51+01:00",
-    "week": 12,
+    "generatedAt": "2026-12-13T17:37+01:00",
+    "week": 16,
     "source": "https://plan.zse.bydgoszcz.pl/lista.html",
     "validity": {
-      "from": "2026-11-16",
-      "to": "2026-11-16"
+      "from": "2026-12-14",
+      "to": "2026-12-14"
     }
   },
   "classes": [
@@ -27,9 +27,11 @@
     "3H",
     "4A",
     "4B",
+    "4D",
     "4E",
     "4F",
     "4H",
+    "4I",
     "4J",
     "5A",
     "5B",
@@ -109,6 +111,7 @@
     "R. Borowczyk",
     "R. Korytek",
     "R. Krzemiński",
+    "R. Owczarzak",
     "R. Pacewicz",
     "R. Rajkowska",
     "R. Wojciechowski",
@@ -202,7 +205,6 @@
     "Sg": "J. Siegert",
     "Sp": "J. Siepniewska-Stańczyk",
     "Sc": "A. Sieracki",
-    "So": "A. Skotnicka-Maciak",
     "Sn": "K. Smoleń",
     "Sm": "Z. Smutek",
     "St": "P. Stachura",
@@ -272,6 +274,7 @@
     "Hala3",
     "Hala4",
     "Hala5",
+    "Hala6",
     "IVY",
     "W-1",
     "W-2",
@@ -341,12 +344,12 @@
       "dayIndex": 2,
       "period": 0,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "K. Bednarek",
       "room": "W-2",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -356,12 +359,12 @@
       "dayIndex": 2,
       "period": 0,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-5",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -453,12 +456,12 @@
       "dayIndex": 2,
       "period": 1,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "K. Bednarek",
       "room": "W-2",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -468,12 +471,12 @@
       "dayIndex": 2,
       "period": 1,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-5",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -535,12 +538,12 @@
       "dayIndex": 2,
       "period": 2,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "K. Bednarek",
       "room": "W-2",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -550,12 +553,12 @@
       "dayIndex": 2,
       "period": 2,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-5",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -634,12 +637,12 @@
       "dayIndex": 2,
       "period": 3,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "K. Bednarek",
       "room": "W-2",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -649,12 +652,12 @@
       "dayIndex": 2,
       "period": 3,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-5",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -824,12 +827,12 @@
       "dayIndex": 4,
       "period": 5,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "T. Lubiewski",
       "room": "W-7",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -938,12 +941,12 @@
       "dayIndex": 4,
       "period": 6,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "T. Lubiewski",
       "room": "W-7",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -1039,12 +1042,12 @@
       "dayIndex": 4,
       "period": 7,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "T. Lubiewski",
       "room": "W-7",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -1096,7 +1099,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "K. Kołodziejski",
-      "room": "111",
+      "room": "213",
       "groups": []
     },
     {
@@ -1106,12 +1109,12 @@
       "dayIndex": 4,
       "period": 8,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "T. Lubiewski",
       "room": "W-7",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -1620,8 +1623,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "T. Lubiewski",
+      "room": "W-7",
       "groups": [
         "1/3"
       ]
@@ -1633,12 +1636,12 @@
       "dayIndex": 2,
       "period": 5,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "2/3",
       "wfGroup": "",
-      "teacher": "T. Lubiewski",
-      "room": "W-7",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
-        "3/3"
+        "2/3"
       ]
     },
     {
@@ -1719,8 +1722,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "T. Lubiewski",
+      "room": "W-7",
       "groups": [
         "1/3"
       ]
@@ -1732,12 +1735,12 @@
       "dayIndex": 2,
       "period": 6,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "2/3",
       "wfGroup": "",
-      "teacher": "T. Lubiewski",
-      "room": "W-7",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
-        "3/3"
+        "2/3"
       ]
     },
     {
@@ -1814,8 +1817,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "T. Lubiewski",
+      "room": "W-7",
       "groups": [
         "1/3"
       ]
@@ -1827,12 +1830,12 @@
       "dayIndex": 2,
       "period": 7,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "2/3",
       "wfGroup": "",
-      "teacher": "T. Lubiewski",
-      "room": "W-7",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
-        "3/3"
+        "2/3"
       ]
     },
     {
@@ -1926,8 +1929,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "T. Lubiewski",
+      "room": "W-7",
       "groups": [
         "1/3"
       ]
@@ -1939,12 +1942,12 @@
       "dayIndex": 2,
       "period": 8,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "2/3",
       "wfGroup": "",
-      "teacher": "T. Lubiewski",
-      "room": "W-7",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
-        "3/3"
+        "2/3"
       ]
     },
     {
@@ -1993,12 +1996,12 @@
       "dayIndex": 1,
       "period": 9,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "J. Tylicki",
       "room": "W-1",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -2077,12 +2080,12 @@
       "dayIndex": 1,
       "period": 10,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "J. Tylicki",
       "room": "W-1",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -2144,12 +2147,12 @@
       "dayIndex": 1,
       "period": 11,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "J. Tylicki",
       "room": "W-1",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -2211,12 +2214,12 @@
       "dayIndex": 1,
       "period": 12,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "J. Tylicki",
       "room": "W-1",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -2348,11 +2351,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 1,
-      "subject": "brak",
+      "subject": "biologia",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "A. Grajek",
+      "room": "213",
       "groups": []
     },
     {
@@ -2375,12 +2378,12 @@
       "dayIndex": 3,
       "period": 1,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "J. Karolkiewicz",
       "room": "W-5",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -2390,12 +2393,12 @@
       "dayIndex": 3,
       "period": 1,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "J. Kuźba",
       "room": "W-7",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -2491,12 +2494,12 @@
       "dayIndex": 3,
       "period": 2,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "J. Karolkiewicz",
       "room": "W-5",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -2506,12 +2509,12 @@
       "dayIndex": 3,
       "period": 2,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "J. Kuźba",
       "room": "W-7",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -2607,12 +2610,12 @@
       "dayIndex": 3,
       "period": 3,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "J. Karolkiewicz",
       "room": "W-5",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -2622,12 +2625,12 @@
       "dayIndex": 3,
       "period": 3,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "J. Kuźba",
       "room": "W-7",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -2719,12 +2722,12 @@
       "dayIndex": 3,
       "period": 4,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "J. Karolkiewicz",
       "room": "W-5",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -2734,12 +2737,12 @@
       "dayIndex": 3,
       "period": 4,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "J. Kuźba",
       "room": "W-7",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -2826,11 +2829,11 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 5,
-      "subject": "biologia",
+      "subject": "historia",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Grajek",
-      "room": "213",
+      "teacher": "M. Zelek",
+      "room": "107",
       "groups": []
     },
     {
@@ -2908,7 +2911,7 @@
       "group": "2/2",
       "wfGroup": "",
       "teacher": "A. Leszczyńska",
-      "room": "226",
+      "room": "203",
       "groups": [
         "2/2"
       ]
@@ -3001,11 +3004,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 8,
-      "subject": "historia",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "M. Zelek",
-      "room": "107",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -3106,12 +3109,12 @@
       "dayIndex": 3,
       "period": 9,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "J. Tylicki",
       "room": "W-1",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -3173,12 +3176,12 @@
       "dayIndex": 3,
       "period": 10,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "J. Tylicki",
       "room": "W-1",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -3240,12 +3243,12 @@
       "dayIndex": 3,
       "period": 11,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "J. Tylicki",
       "room": "W-1",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -3307,12 +3310,12 @@
       "dayIndex": 3,
       "period": 12,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "J. Tylicki",
       "room": "W-1",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -3630,7 +3633,7 @@
       "group": "2/2",
       "wfGroup": "",
       "teacher": "I. Kowalska",
-      "room": "104",
+      "room": "204",
       "groups": [
         "2/2"
       ]
@@ -5086,11 +5089,11 @@
       "day": "Poniedziałek",
       "dayIndex": 0,
       "period": 1,
-      "subject": "brak",
+      "subject": "biologia",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "A. Grajek",
+      "room": "213",
       "groups": []
     },
     {
@@ -5099,11 +5102,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 1,
-      "subject": "biologia",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Grajek",
-      "room": "213",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -5805,8 +5808,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "1/3",
       "wfGroup": "",
-      "teacher": "M. Wilczyńska",
-      "room": "W-1",
+      "teacher": "K. Tabor",
+      "room": "IVY",
       "groups": [
         "1/3"
       ]
@@ -5818,12 +5821,12 @@
       "dayIndex": 0,
       "period": 0,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "2/3",
       "wfGroup": "",
-      "teacher": "K. Tabor",
-      "room": "IVY",
+      "teacher": "M. Wilczyńska",
+      "room": "W-1",
       "groups": [
-        "3/3"
+        "2/3"
       ]
     },
     {
@@ -5904,8 +5907,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "1/3",
       "wfGroup": "",
-      "teacher": "M. Wilczyńska",
-      "room": "W-1",
+      "teacher": "K. Tabor",
+      "room": "IVY",
       "groups": [
         "1/3"
       ]
@@ -5917,12 +5920,12 @@
       "dayIndex": 0,
       "period": 1,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "2/3",
       "wfGroup": "",
-      "teacher": "K. Tabor",
-      "room": "IVY",
+      "teacher": "M. Wilczyńska",
+      "room": "W-1",
       "groups": [
-        "3/3"
+        "2/3"
       ]
     },
     {
@@ -6020,8 +6023,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "1/3",
       "wfGroup": "",
-      "teacher": "M. Wilczyńska",
-      "room": "W-1",
+      "teacher": "K. Tabor",
+      "room": "IVY",
       "groups": [
         "1/3"
       ]
@@ -6033,12 +6036,12 @@
       "dayIndex": 0,
       "period": 2,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "2/3",
       "wfGroup": "",
-      "teacher": "K. Tabor",
-      "room": "IVY",
+      "teacher": "M. Wilczyńska",
+      "room": "W-1",
       "groups": [
-        "3/3"
+        "2/3"
       ]
     },
     {
@@ -6136,8 +6139,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "1/3",
       "wfGroup": "",
-      "teacher": "M. Wilczyńska",
-      "room": "W-1",
+      "teacher": "K. Tabor",
+      "room": "IVY",
       "groups": [
         "1/3"
       ]
@@ -6149,12 +6152,12 @@
       "dayIndex": 0,
       "period": 3,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "2/3",
       "wfGroup": "",
-      "teacher": "K. Tabor",
-      "room": "IVY",
+      "teacher": "M. Wilczyńska",
+      "room": "W-1",
       "groups": [
-        "3/3"
+        "2/3"
       ]
     },
     {
@@ -6250,12 +6253,12 @@
       "dayIndex": 0,
       "period": 4,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "Z. Smutek",
       "room": "W-5",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -6330,12 +6333,12 @@
       "dayIndex": 0,
       "period": 5,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "Z. Smutek",
       "room": "W-5",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -6412,12 +6415,12 @@
       "dayIndex": 0,
       "period": 6,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "Z. Smutek",
       "room": "W-5",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -6494,12 +6497,12 @@
       "dayIndex": 0,
       "period": 7,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "Z. Smutek",
       "room": "W-5",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -6824,12 +6827,12 @@
       "dayIndex": 1,
       "period": 0,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "S. Wilczyński",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -6839,12 +6842,12 @@
       "dayIndex": 1,
       "period": 0,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "M. Wilczyńska",
       "room": "W-1",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -6940,12 +6943,12 @@
       "dayIndex": 1,
       "period": 1,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "S. Wilczyński",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -6955,12 +6958,12 @@
       "dayIndex": 1,
       "period": 1,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "M. Wilczyńska",
       "room": "W-1",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -7039,12 +7042,12 @@
       "dayIndex": 1,
       "period": 2,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "S. Wilczyński",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -7054,12 +7057,12 @@
       "dayIndex": 1,
       "period": 2,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "M. Wilczyńska",
       "room": "W-1",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -7138,12 +7141,12 @@
       "dayIndex": 1,
       "period": 3,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "S. Wilczyński",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -7153,12 +7156,12 @@
       "dayIndex": 1,
       "period": 3,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "3/3",
       "wfGroup": "",
       "teacher": "M. Wilczyńska",
       "room": "W-1",
       "groups": [
-        "2/3"
+        "3/3"
       ]
     },
     {
@@ -7306,12 +7309,12 @@
       "dayIndex": 1,
       "period": 5,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "Z. Smutek",
       "room": "W-5",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -7392,12 +7395,12 @@
       "dayIndex": 1,
       "period": 6,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "Z. Smutek",
       "room": "W-5",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -7474,12 +7477,12 @@
       "dayIndex": 1,
       "period": 7,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "Z. Smutek",
       "room": "W-5",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -7584,12 +7587,12 @@
       "dayIndex": 1,
       "period": 8,
       "subject": "Zaj.Prakt_1",
-      "group": "3/3",
+      "group": "1/3",
       "wfGroup": "",
       "teacher": "Z. Smutek",
       "room": "W-5",
       "groups": [
-        "3/3"
+        "1/3"
       ]
     },
     {
@@ -8180,7 +8183,7 @@
       "group": "1/2",
       "wfGroup": "",
       "teacher": "I. Kowalska",
-      "room": "104",
+      "room": "204",
       "groups": [
         "1/2"
       ]
@@ -8210,7 +8213,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "M. Tomczak",
-      "room": "106",
+      "room": "309",
       "groups": []
     },
     {
@@ -9073,11 +9076,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 3,
-      "subject": "syst.oper.",
+      "subject": "matematyka",
       "group": "",
       "wfGroup": "",
-      "teacher": "M. Geruzel",
-      "room": "217",
+      "teacher": "E. Łabuńska",
+      "room": "110",
       "groups": []
     },
     {
@@ -9553,7 +9556,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "D. Czyżewski",
-      "room": "312",
+      "room": "105",
       "groups": []
     },
     {
@@ -9575,11 +9578,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 8,
-      "subject": "matematyka",
+      "subject": "syst.oper.",
       "group": "",
       "wfGroup": "",
-      "teacher": "E. Łabuńska",
-      "room": "110",
+      "teacher": "M. Geruzel",
+      "room": "214",
       "groups": []
     },
     {
@@ -9834,7 +9837,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "M. Tomczak",
-      "room": "106",
+      "room": "107",
       "groups": []
     },
     {
@@ -10133,7 +10136,7 @@
       "group": "2/2",
       "wfGroup": "",
       "teacher": "G. Kubiak",
-      "room": "221",
+      "room": "pc5",
       "groups": [
         "2/2"
       ]
@@ -10232,7 +10235,7 @@
       "group": "2/2",
       "wfGroup": "",
       "teacher": "G. Kubiak",
-      "room": "221",
+      "room": "pc5",
       "groups": [
         "2/2"
       ]
@@ -10937,7 +10940,7 @@
       "group": "1/2",
       "wfGroup": "",
       "teacher": "K. Łabuńska",
-      "room": "pc5",
+      "room": "221",
       "groups": [
         "1/2"
       ]
@@ -11036,7 +11039,7 @@
       "group": "1/2",
       "wfGroup": "",
       "teacher": "K. Łabuńska",
-      "room": "pc5",
+      "room": "221",
       "groups": [
         "1/2"
       ]
@@ -11357,12 +11360,12 @@
       "dayIndex": 0,
       "period": 0,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "S. Wilczyński",
+      "room": "W-6",
       "groups": [
-        "2/3"
+        "1/3"
       ]
     },
     {
@@ -11374,8 +11377,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "3/3",
       "wfGroup": "",
-      "teacher": "S. Wilczyński",
-      "room": "W-6",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
         "3/3"
       ]
@@ -11458,12 +11461,12 @@
       "dayIndex": 0,
       "period": 1,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "S. Wilczyński",
+      "room": "W-6",
       "groups": [
-        "2/3"
+        "1/3"
       ]
     },
     {
@@ -11475,8 +11478,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "3/3",
       "wfGroup": "",
-      "teacher": "S. Wilczyński",
-      "room": "W-6",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
         "3/3"
       ]
@@ -11559,12 +11562,12 @@
       "dayIndex": 0,
       "period": 2,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "S. Wilczyński",
+      "room": "W-6",
       "groups": [
-        "2/3"
+        "1/3"
       ]
     },
     {
@@ -11576,8 +11579,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "3/3",
       "wfGroup": "",
-      "teacher": "S. Wilczyński",
-      "room": "W-6",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
         "3/3"
       ]
@@ -11643,12 +11646,12 @@
       "dayIndex": 0,
       "period": 3,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "S. Wilczyński",
+      "room": "W-6",
       "groups": [
-        "2/3"
+        "1/3"
       ]
     },
     {
@@ -11660,8 +11663,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "3/3",
       "wfGroup": "",
-      "teacher": "S. Wilczyński",
-      "room": "W-6",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
         "3/3"
       ]
@@ -11738,12 +11741,12 @@
       "dayIndex": 0,
       "period": 4,
       "subject": "Zaj.Prakt_1",
-      "group": "2/3",
+      "group": "1/3",
       "wfGroup": "",
-      "teacher": "J. Truszkowski",
-      "room": "W-2",
+      "teacher": "S. Wilczyński",
+      "room": "W-6",
       "groups": [
-        "2/3"
+        "1/3"
       ]
     },
     {
@@ -11755,8 +11758,8 @@
       "subject": "Zaj.Prakt_1",
       "group": "3/3",
       "wfGroup": "",
-      "teacher": "S. Wilczyński",
-      "room": "W-6",
+      "teacher": "J. Truszkowski",
+      "room": "W-2",
       "groups": [
         "3/3"
       ]
@@ -11837,12 +11840,12 @@
       "dayIndex": 0,
       "period": 5,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -11938,12 +11941,12 @@
       "dayIndex": 0,
       "period": 6,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -12022,12 +12025,12 @@
       "dayIndex": 0,
       "period": 7,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -12119,12 +12122,12 @@
       "dayIndex": 0,
       "period": 8,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -12201,12 +12204,12 @@
       "dayIndex": 0,
       "period": 9,
       "subject": "Zaj.Prakt_1",
-      "group": "1/3",
+      "group": "2/3",
       "wfGroup": "",
       "teacher": "Z. Jakubiak",
       "room": "W-6",
       "groups": [
-        "1/3"
+        "2/3"
       ]
     },
     {
@@ -12297,11 +12300,11 @@
       "day": "Środa",
       "dayIndex": 2,
       "period": 0,
-      "subject": "brak",
+      "subject": "r_fizyka",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "K. Kołodziejski",
+      "room": "211",
       "groups": []
     },
     {
@@ -12514,7 +12517,7 @@
       "group": "2/2",
       "wfGroup": "",
       "teacher": "K. Kosecka",
-      "room": "204",
+      "room": "104",
       "groups": [
         "2/2"
       ]
@@ -13080,11 +13083,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 9,
-      "subject": "r_fizyka",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "K. Kołodziejski",
-      "room": "211",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -13364,7 +13367,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "M. Tomczak",
-      "room": "106",
+      "room": "107",
       "groups": []
     },
     {
@@ -13528,7 +13531,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "I. Dziemitko",
-      "room": "105",
+      "room": "312",
       "groups": []
     },
     {
@@ -13627,7 +13630,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "I. Dziemitko",
-      "room": "105",
+      "room": "312",
       "groups": []
     },
     {
@@ -14061,11 +14064,11 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 0,
-      "subject": "brak",
+      "subject": "fizyka",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "K. Kołodziejski",
+      "room": "213",
       "groups": []
     },
     {
@@ -14358,7 +14361,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "M. Tomczak",
-      "room": "106",
+      "room": "5",
       "groups": []
     },
     {
@@ -14393,11 +14396,11 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 4,
-      "subject": "historia",
+      "subject": "zaj.z wych.",
       "group": "",
       "wfGroup": "",
-      "teacher": "K. Grabska",
-      "room": "110",
+      "teacher": "H. Kulczewska",
+      "room": "5",
       "groups": []
     },
     {
@@ -14488,10 +14491,10 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 5,
-      "subject": "fizyka",
+      "subject": "historia",
       "group": "",
       "wfGroup": "",
-      "teacher": "K. Kołodziejski",
+      "teacher": "K. Grabska",
       "room": "211",
       "groups": []
     },
@@ -14839,11 +14842,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 9,
-      "subject": "zaj.z wych.",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "H. Kulczewska",
-      "room": "108",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -15104,11 +15107,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 0,
-      "subject": "brak",
+      "subject": "j.polski",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "P. Kulpa",
+      "room": "215",
       "groups": []
     },
     {
@@ -15130,11 +15133,11 @@
       "day": "Poniedziałek",
       "dayIndex": 0,
       "period": 1,
-      "subject": "r_matematyka",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "D. Bartkowska",
-      "room": "216",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -15201,11 +15204,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 1,
-      "subject": "brak",
+      "subject": "j.polski",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "P. Kulpa",
+      "room": "215",
       "groups": []
     },
     {
@@ -15240,11 +15243,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 2,
-      "subject": "brak",
+      "subject": "geografia",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "A. Gałdecka-Wysk",
+      "room": "220",
       "groups": []
     },
     {
@@ -15530,7 +15533,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "M. Czeszewska",
-      "room": "202",
+      "room": "106",
       "groups": []
     },
     {
@@ -15543,7 +15546,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "I. Kowalska",
-      "room": "220",
+      "room": "311",
       "groups": []
     },
     {
@@ -15556,7 +15559,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "J. Czerniak",
-      "room": "309",
+      "room": "311",
       "groups": []
     },
     {
@@ -15688,11 +15691,11 @@
       "day": "Środa",
       "dayIndex": 2,
       "period": 6,
-      "subject": "historia",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "M. Zelek",
-      "room": "107",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -15770,11 +15773,11 @@
       "day": "Środa",
       "dayIndex": 2,
       "period": 7,
-      "subject": "geografia",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -15796,11 +15799,11 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 7,
-      "subject": "r_fizyka",
+      "subject": "r_matematyka",
       "group": "",
       "wfGroup": "",
-      "teacher": "K. Kołodziejski",
-      "room": "211",
+      "teacher": "D. Bartkowska",
+      "room": "216",
       "groups": []
     },
     {
@@ -15839,11 +15842,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 8,
-      "subject": "brak",
+      "subject": "historia",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "M. Zelek",
+      "room": "107",
       "groups": []
     },
     {
@@ -15865,11 +15868,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 8,
-      "subject": "j.polski",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "P. Kulpa",
-      "room": "215",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -15904,11 +15907,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 9,
-      "subject": "brak",
+      "subject": "r_fizyka",
       "group": "",
       "wfGroup": "",
-      "teacher": "brak",
-      "room": "brak",
+      "teacher": "K. Kołodziejski",
+      "room": "211",
       "groups": []
     },
     {
@@ -15930,11 +15933,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 9,
-      "subject": "j.polski",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "P. Kulpa",
-      "room": "215",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -16242,7 +16245,7 @@
       "group": "2/2",
       "wfGroup": "",
       "teacher": "I. Kowalska",
-      "room": "104",
+      "room": "204",
       "groups": [
         "2/2"
       ]
@@ -16861,6 +16864,921 @@
       "groups": []
     },
     {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 0,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 0,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 0,
+      "subject": "K i MST",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "G. Kantowicz",
+      "room": "1 TELE",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 0,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 0,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 1,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 1,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 1,
+      "subject": "K i MST",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "G. Kantowicz",
+      "room": "1 TELE",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 1,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 1,
+      "subject": "matematyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Sumicka",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 2,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "2/2",
+      "teacher": "Ł. Dolski",
+      "room": "Hala2",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 2,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 2,
+      "subject": "K i MST",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "G. Kantowicz",
+      "room": "1 TELE",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 2,
+      "subject": "j.angielski",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "M. Czeszewska",
+      "room": "203",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 2,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "1/2",
+      "teacher": "S. Sędalska",
+      "room": "Hala2",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 2,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "2/2",
+      "teacher": "Ł. Dolski",
+      "room": "Hala1",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 2,
+      "subject": "r_matematyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Sumicka",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 3,
+      "subject": "j.polski",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "D. Wojtuń",
+      "room": "108",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 3,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "1/2",
+      "teacher": "S. Sędalska",
+      "room": "Hala6",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 3,
+      "subject": "K i MST",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "G. Kantowicz",
+      "room": "1 TELE",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 3,
+      "subject": "j.angielski",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "M. Czeszewska",
+      "room": "203",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 3,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "1/2",
+      "teacher": "S. Sędalska",
+      "room": "Hala2",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 3,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "2/2",
+      "teacher": "Ł. Dolski",
+      "room": "Hala1",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 3,
+      "subject": "s.k.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "G. Kantowicz",
+      "room": "309",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 4,
+      "subject": "r_fizyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "K. Kołodziejski",
+      "room": "211",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 4,
+      "subject": "matematyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Sumicka",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 4,
+      "subject": "chemia",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Rybacka",
+      "room": "306",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 4,
+      "subject": "geografia",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Gałdecka-Wysk",
+      "room": "220",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 4,
+      "subject": "historia",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "K. Grabska",
+      "room": "110",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 5,
+      "subject": "r_fizyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "K. Kołodziejski",
+      "room": "211",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 5,
+      "subject": "matematyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Sumicka",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 5,
+      "subject": "j.polski",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "D. Wojtuń",
+      "room": "108",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 5,
+      "subject": "j.niemiecki",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "M. Chełmińska",
+      "room": "205",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 5,
+      "subject": "K i MST",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "J. Czerniak",
+      "room": "1 TELE",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 5,
+      "subject": "s.t.d.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Baranowska",
+      "room": "309",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 6,
+      "subject": "j.angielski",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "M. Czeszewska",
+      "room": "203",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 6,
+      "subject": "j.niemiecki",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "M. Chełmińska",
+      "room": "205",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 6,
+      "subject": "s.t.d.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Baranowska",
+      "room": "309",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 6,
+      "subject": "j.polski",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "D. Wojtuń",
+      "room": "108",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 6,
+      "subject": "j.angielski",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "M. Czeszewska",
+      "room": "203",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 6,
+      "subject": "K i MST",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "J. Czerniak",
+      "room": "1 TELE",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 6,
+      "subject": "s.t.d.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Baranowska",
+      "room": "309",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 7,
+      "subject": "zaj.z wych.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Czeszewska",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 7,
+      "subject": "s.t.d.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Baranowska",
+      "room": "309",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 7,
+      "subject": "z_angielski",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "W. Korput",
+      "room": "106",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 7,
+      "subject": "K i MST",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "J. Czerniak",
+      "room": "1 TELE",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 7,
+      "subject": "j.angielski",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "M. Czeszewska",
+      "room": "203",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 8,
+      "subject": "geografia",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Gałdecka-Wysk",
+      "room": "220",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 8,
+      "subject": "chemia",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Rybacka",
+      "room": "306",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 8,
+      "subject": "j.angielski",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "M. Czeszewska",
+      "room": "203",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 8,
+      "subject": "K i MST",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "J. Czerniak",
+      "room": "1 TELE",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 8,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 9,
+      "subject": "religia-1/1",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "T. Poćwiardowski",
+      "room": "202",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 9,
+      "subject": "A RSK",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "R. Owczarzak",
+      "room": "1 TELE",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 9,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 9,
+      "subject": "A RSK",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "R. Owczarzak",
+      "room": "1 TELE",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 9,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 10,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 10,
+      "subject": "A RSK",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "R. Owczarzak",
+      "room": "1 TELE",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 10,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 10,
+      "subject": "A RSK",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "R. Owczarzak",
+      "room": "1 TELE",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 10,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 11,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 11,
+      "subject": "A RSK",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "R. Owczarzak",
+      "room": "1 TELE",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 11,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 11,
+      "subject": "A RSK",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "R. Owczarzak",
+      "room": "1 TELE",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4D",
+      "classLabel": "4D 4D PBŚ",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 11,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
       "class": "4E",
       "classLabel": "4E",
       "day": "Poniedziałek",
@@ -17122,7 +18040,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "I. Dziemitko",
-      "room": "105",
+      "room": "309",
       "groups": []
     },
     {
@@ -17826,7 +18744,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "K. Smoleń",
-      "room": "107",
+      "room": "106",
       "groups": []
     },
     {
@@ -18270,7 +19188,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "M. Bzdawka",
-      "room": "214",
+      "room": "220",
       "groups": []
     },
     {
@@ -18369,7 +19287,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "M. Bzdawka",
-      "room": "214",
+      "room": "220",
       "groups": []
     },
     {
@@ -18438,7 +19356,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "I. Dziemitko",
-      "room": "105",
+      "room": "110",
       "groups": []
     },
     {
@@ -18507,7 +19425,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "I. Dziemitko",
-      "room": "105",
+      "room": "110",
       "groups": []
     },
     {
@@ -19525,6 +20443,938 @@
     {
       "class": "4H",
       "classLabel": "4H 4H ATOS",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 10,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 0,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 0,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 0,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 0,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 0,
+      "subject": "wit.i ap.int",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "S. Sidor",
+      "room": "217",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 1,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 1,
+      "subject": "religia-1/1",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "T. Poćwiardowski",
+      "room": "202",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 1,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 1,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 1,
+      "subject": "fizyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "K. Kołodziejski",
+      "room": "306",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 2,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "1/2",
+      "teacher": "S. Sędalska",
+      "room": "Hala4",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 2,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "2/2",
+      "teacher": "Ł. Dolski",
+      "room": "Hala2",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 2,
+      "subject": "t.p.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Bzdawka",
+      "room": "217",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 2,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "1/2",
+      "teacher": "S. Sędalska",
+      "room": "Hala6",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 2,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "2/2",
+      "teacher": "Ł. Dolski",
+      "room": "Hala1",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 2,
+      "subject": "r_informat.",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "J. Torzecka",
+      "room": "pc1",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 2,
+      "subject": "Pr.Ap.In.",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "M. Geruzel",
+      "room": "pc5",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 3,
+      "subject": "r_matematyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Sumicka",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 3,
+      "subject": "t.p.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "M. Bzdawka",
+      "room": "217",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 3,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "1/2",
+      "teacher": "S. Sędalska",
+      "room": "Hala6",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 3,
+      "subject": "wf",
+      "group": "",
+      "wfGroup": "2/2",
+      "teacher": "Ł. Dolski",
+      "room": "Hala1",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 3,
+      "subject": "r_informat.",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "J. Torzecka",
+      "room": "pc1",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 3,
+      "subject": "Pr.Ap.In.",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "M. Geruzel",
+      "room": "pc5",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 4,
+      "subject": "j.polski",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "D. Wojtuń",
+      "room": "108",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 4,
+      "subject": "j.polski",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "D. Wojtuń",
+      "room": "106",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 4,
+      "subject": "j.angielski",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "K. Gałek-Stachura",
+      "room": "204",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 4,
+      "subject": "r_informat.",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "J. Torzecka",
+      "room": "pc1",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 4,
+      "subject": "ABD",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "S. Sidor",
+      "room": "pc2",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 4,
+      "subject": "Pr.Ap.In.",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "M. Geruzel",
+      "room": "221",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 4,
+      "subject": "geografia",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Gałdecka-Wysk",
+      "room": "220",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 5,
+      "subject": "j.polski",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "D. Wojtuń",
+      "room": "108",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 5,
+      "subject": "zaj.z wych.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "K. Grabska",
+      "room": "106",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 5,
+      "subject": "j.angielski",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "K. Gałek-Stachura",
+      "room": "204",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 5,
+      "subject": "r_informat.",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "J. Torzecka",
+      "room": "pc1",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 5,
+      "subject": "ABD",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "S. Sidor",
+      "room": "pc2",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 5,
+      "subject": "Pr.Ap.In.",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "M. Geruzel",
+      "room": "221",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 5,
+      "subject": "sys.baz.dan.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "R. Korytek",
+      "room": "214",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 6,
+      "subject": "j.angielski",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "K. Gałek-Stachura",
+      "room": "204",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 6,
+      "subject": "j.angielski",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "W. Korput",
+      "room": "301",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 6,
+      "subject": "wit.i ap.int",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "S. Sidor",
+      "room": "217",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 6,
+      "subject": "matematyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Sumicka",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 6,
+      "subject": "Pr.Ap.In.",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "M. Geruzel",
+      "room": "221",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 6,
+      "subject": "ABD",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "S. Sidor",
+      "room": "pc2",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 6,
+      "subject": "sys.baz.dan.",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "R. Korytek",
+      "room": "214",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 7,
+      "subject": "j.niemiecki",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "T. Janka",
+      "room": "303",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 7,
+      "subject": "j.niemiecki",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "I. Kowalska",
+      "room": "104",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 7,
+      "subject": "geografia",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Gałdecka-Wysk",
+      "room": "220",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 7,
+      "subject": "matematyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Sumicka",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 7,
+      "subject": "Pr.Ap.In.",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "M. Geruzel",
+      "room": "221",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 7,
+      "subject": "ABD",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "S. Sidor",
+      "room": "pc2",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 7,
+      "subject": "matematyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "A. Sumicka",
+      "room": "105",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 8,
+      "subject": "fizyka",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "K. Kołodziejski",
+      "room": "211",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 8,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 8,
+      "subject": "Pr.Ap.In.",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "M. Geruzel",
+      "room": "pc1",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 8,
+      "subject": "j.angielski",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "W. Korput",
+      "room": "301",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 8,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 8,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 9,
+      "subject": "historia",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "K. Grabska",
+      "room": "107",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 9,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 9,
+      "subject": "Pr.Ap.In.",
+      "group": "1/2",
+      "wfGroup": "",
+      "teacher": "M. Geruzel",
+      "room": "pc1",
+      "groups": [
+        "1/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 9,
+      "subject": "j.angielski",
+      "group": "2/2",
+      "wfGroup": "",
+      "teacher": "W. Korput",
+      "room": "301",
+      "groups": [
+        "2/2"
+      ]
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 9,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Piątek",
+      "dayIndex": 4,
+      "period": 9,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Poniedziałek",
+      "dayIndex": 0,
+      "period": 10,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Wtorek",
+      "dayIndex": 1,
+      "period": 10,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Środa",
+      "dayIndex": 2,
+      "period": 10,
+      "subject": "wit.i ap.int",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "S. Sidor",
+      "room": "214",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
+      "day": "Czwartek",
+      "dayIndex": 3,
+      "period": 10,
+      "subject": "brak",
+      "group": "",
+      "wfGroup": "",
+      "teacher": "brak",
+      "room": "brak",
+      "groups": []
+    },
+    {
+      "class": "4I",
+      "classLabel": "4I",
       "day": "Piątek",
       "dayIndex": 4,
       "period": 10,
@@ -21226,7 +23076,7 @@
       "day": "Środa",
       "dayIndex": 2,
       "period": 0,
-      "subject": "Di 105 zajęcia unijne",
+      "subject": "Di 105 zaj uni",
       "group": "",
       "wfGroup": "",
       "teacher": "brak",
@@ -21297,11 +23147,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 1,
-      "subject": "dor.zaw.",
+      "subject": "matematyka",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "I. Dziemitko",
+      "room": "105",
       "groups": []
     },
     {
@@ -21310,7 +23160,7 @@
       "day": "Środa",
       "dayIndex": 2,
       "period": 1,
-      "subject": "Di 105 zajęcia unijne",
+      "subject": "Di 105 zaj uni",
       "group": "",
       "wfGroup": "",
       "teacher": "brak",
@@ -21381,11 +23231,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 2,
-      "subject": "dor.zaw.",
+      "subject": "matematyka",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "I. Dziemitko",
+      "room": "105",
       "groups": []
     },
     {
@@ -21839,11 +23689,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 8,
-      "subject": "matematyka",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "I. Dziemitko",
-      "room": "105",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -21904,11 +23754,11 @@
       "day": "Wtorek",
       "dayIndex": 1,
       "period": 9,
-      "subject": "matematyka",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "I. Dziemitko",
-      "room": "105",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -21986,7 +23836,7 @@
       "day": "Środa",
       "dayIndex": 2,
       "period": 0,
-      "subject": "Di 105 zajęcia unijne",
+      "subject": "Di 105 zaj uni",
       "group": "",
       "wfGroup": "",
       "teacher": "brak",
@@ -22066,7 +23916,7 @@
       "day": "Środa",
       "dayIndex": 2,
       "period": 1,
-      "subject": "Di 105 zajęcia unijne",
+      "subject": "Di 105 zaj uni",
       "group": "",
       "wfGroup": "",
       "teacher": "brak",
@@ -22096,7 +23946,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "I. Dziemitko",
-      "room": "105",
+      "room": "312",
       "groups": []
     },
     {
@@ -22191,7 +24041,7 @@
       "group": "",
       "wfGroup": "",
       "teacher": "I. Dziemitko",
-      "room": "105",
+      "room": "312",
       "groups": []
     },
     {
@@ -22364,7 +24214,7 @@
       "group": "1/2",
       "wfGroup": "",
       "teacher": "K. Kosecka",
-      "room": "204",
+      "room": "104",
       "groups": [
         "1/2"
       ]
@@ -23022,7 +24872,7 @@
       "group": "1/2",
       "wfGroup": "",
       "teacher": "K. Kosecka",
-      "room": "204",
+      "room": "104",
       "groups": [
         "1/2"
       ]
@@ -23199,11 +25049,11 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 5,
-      "subject": "dor.zaw.",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -23281,11 +25131,11 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 6,
-      "subject": "dor.zaw.",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -24983,11 +26833,11 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 7,
-      "subject": "dor.zaw.",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -25048,11 +26898,11 @@
       "day": "Piątek",
       "dayIndex": 4,
       "period": 8,
-      "subject": "dor.zaw.",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -25167,11 +27017,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 0,
-      "subject": "dor.zaw.",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
@@ -25253,11 +27103,11 @@
       "day": "Czwartek",
       "dayIndex": 3,
       "period": 1,
-      "subject": "dor.zaw.",
+      "subject": "brak",
       "group": "",
       "wfGroup": "",
-      "teacher": "A. Gałdecka-Wysk",
-      "room": "220",
+      "teacher": "brak",
+      "room": "brak",
       "groups": []
     },
     {
