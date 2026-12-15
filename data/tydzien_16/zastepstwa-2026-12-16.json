@@ -1,0 +1,530 @@
+[
+  [
+    "Tomasz Ciżmowski",
+    "0",
+    "2 I(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "1",
+    "2 I(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "2",
+    "3 D(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "3",
+    "3 D(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "Zajęcia z klasą i wg planu 3a"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "4",
+    "3 D(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "Zajęcia z klasą i wg planu 3a"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "5",
+    "2 B(1)",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "2",
+    "4 D(2)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "3",
+    "4 D(2)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "4",
+    "4 B",
+    "107",
+    "M. Rybacka",
+    "za nieobecny oddział"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "6",
+    "5 A(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "7",
+    "5 A(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "8",
+    "4 D(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "4",
+    "4 I(1)",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "5",
+    "4 I(1)",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "6",
+    "4 H(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "7",
+    "4 H(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "0",
+    "2 B",
+    "108",
+    "D. Wróblewska",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "1",
+    "2 B",
+    "108",
+    "D. Wróblewska",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "3",
+    "5 H",
+    "108",
+    "A. Dembczyńska",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "0",
+    "3 D",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "Uczniowie niebiorący udziału w wycieczce - dołączają do klasy 3a"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "1",
+    "4 J",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Karolina Kosecka",
+    "2",
+    "3 D(2)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "Uczniowie niebiorący udziału w wycieczce - dołączają do klasy 3a"
+  ],
+  [
+    "Karolina Kosecka",
+    "3",
+    "3 D(2)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "Uczniowie niebiorący udziału w wycieczce - dołączają do klasy 3a"
+  ],
+  [
+    "Karolina Kosecka",
+    "5",
+    "2 B(2)",
+    "104",
+    "D. Wojtuń",
+    "za nieobecny oddział"
+  ],
+  [
+    "Karolina Kosecka",
+    "6",
+    "1 I",
+    "Zastępstwo",
+    "brak",
+    "Uczniowie niebiorący udziału w wycieczce - dołączają do klasy 1h"
+  ],
+  [
+    "Karolina Kosecka",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "2",
+    "2 I(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "3",
+    "2 I(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "4",
+    "2 I(1)",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "5",
+    "2 I(1)",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "6",
+    "2 I",
+    "218",
+    "G. Kubiak",
+    "so - przeniesione z czwartku z 9 godz. lekcytjnej"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "7",
+    "1 F(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "8",
+    "1 F(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "9",
+    "1 F",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Sławomira Sędalska",
+    "2",
+    "4 I(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Sławomira Sędalska",
+    "3",
+    "4 I(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Sławomira Sędalska",
+    "4",
+    "Wychowanie fizyczne",
+    "Hala3",
+    "R. Borowczyk",
+    "za nieobecny oddział"
+  ],
+  [
+    "Sławomira Sędalska",
+    "5",
+    "Wychowanie fizyczne",
+    "Hala3",
+    "R. Borowczyk",
+    "za nieobecny oddział"
+  ],
+  [
+    "Sławomira Sędalska",
+    "7",
+    "2 B(2)",
+    "Hala2",
+    "R. Borowczyk",
+    "złączenie grup"
+  ],
+  [
+    "Sławomira Sędalska",
+    "8",
+    "5 B(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Sławomira Sędalska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Piotr Stachura",
+    "3",
+    "1 F",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Piotr Stachura",
+    "4",
+    "1 F",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Piotr Stachura",
+    "5",
+    "1 F",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Piotr Stachura",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "4",
+    "4 J(2)",
+    "6",
+    "W. Korput",
+    "za nieobecny oddział"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "5",
+    "3 A(1)",
+    "306",
+    "M. Rybacka",
+    "za nieobecny oddział - zajęcia dla całej klasy"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "6",
+    "1 A(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "7",
+    "1 A(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "8",
+    "4 J(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "9",
+    "4 J(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "techniczny Vacat tech",
+    "0",
+    "5 I(1)",
+    "221",
+    "M. Bzdawka",
+    "brak"
+  ],
+  [
+    "techniczny Vacat tech",
+    "1",
+    "5 I(1)",
+    "221",
+    "M. Bzdawka",
+    "brak"
+  ],
+  [
+    "techniczny Vacat tech",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Wójcik-Wasilewska",
+    "6",
+    "5 J(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Wójcik-Wasilewska",
+    "7",
+    "5 I(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Wójcik-Wasilewska",
+    "8",
+    "2 B(1)",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Wójcik-Wasilewska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Małgorzata Zelek",
+    "7",
+    "4 B",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ]
+]
