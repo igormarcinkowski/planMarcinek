@@ -1,0 +1,634 @@
+[
+  [
+    "Rafał Borowczyk",
+    "6",
+    "2 B(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Borowczyk",
+    "7",
+    "2 B(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Borowczyk",
+    "8",
+    "1 I(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Rafał Borowczyk",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "0",
+    "1 H(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "1",
+    "1 H(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "3",
+    "2 D(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "4",
+    "2 D(1)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Tomasz Ciżmowski",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "2",
+    "4 A(2)",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "3",
+    "4 A(2)",
+    "203",
+    "S. Sędalska",
+    "za nieobecny oddział- wf"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "4",
+    "4 A",
+    "106",
+    "G. Kantowicz",
+    "za nieobecny oddział; urzadz.elekt"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "5",
+    "5 A(2)",
+    "217",
+    "J. Czerniak",
+    "za nieobecny oddział; urzadz.elekt sala 217 złączenie grup"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "6",
+    "4 D(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "7",
+    "5 A(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "8",
+    "5 A(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "9",
+    "1 B(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Magdalena Czeszewska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Łukasz Dolski",
+    "1",
+    "Wychowanie fizyczne",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Łukasz Dolski",
+    "2",
+    "Wychowanie fizyczne",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Łukasz Dolski",
+    "3",
+    "Wychowanie fizyczne",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Łukasz Dolski",
+    "4",
+    "Wychowanie fizyczne",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "osoby z 5H zwolnione do domu, osoby z 5B świetlica"
+  ],
+  [
+    "Łukasz Dolski",
+    "5",
+    "Wychowanie fizyczne",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "osoby z 5H zwolnione do domu, osoby z 5B świetlica"
+  ],
+  [
+    "Łukasz Dolski",
+    "6",
+    "Wychowanie fizyczne",
+    "Hala5",
+    "R. Krzemiński",
+    "brak"
+  ],
+  [
+    "Łukasz Dolski",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "0",
+    "5 B(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "1",
+    "5 B(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "2",
+    "5 F(1)",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "osoby nie uczęszczające na wf przychodzą na 3 h lek. pozostałe osoby świetlica"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "3",
+    "5 F(2)",
+    "204",
+    "A. Sieracki",
+    "za nieobecny oddział"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "4",
+    "5 F(2)",
+    "204",
+    "A. Gałdecka-Wysk",
+    "za nieobecny oddział"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "5",
+    "4 H(1)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "7",
+    "2 H(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "8",
+    "5 F(2)",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Kamila Gałek-Stachura",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "2",
+    "5 H",
+    "108",
+    "A. Dembczyńska",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "3",
+    "5 H",
+    "108",
+    "A. Dembczyńska",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "5",
+    "2 I",
+    "214",
+    "D. Wojtuń",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "6",
+    "2 I",
+    "214",
+    "D. Wojtuń",
+    "brak"
+  ],
+  [
+    "Danuta Gierczak-Pliszka",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "0",
+    "2 B",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "1",
+    "2 B",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "3",
+    "3 F",
+    "211",
+    "M. Rybacka",
+    "za nieobecny oddział; e_zdrowotna"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "5",
+    "1 D",
+    "211",
+    "M. Chełmińska",
+    "za nieobecny oddział; j. niemiecki zawodowy"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "6",
+    "3 D",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "7",
+    "1 A",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "8",
+    "1 A",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Krzysztof Kołodziejski",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Karolina Kosecka",
+    "3",
+    "1 I(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Karolina Kosecka",
+    "4",
+    "2 B(2)",
+    "213",
+    "A. Grajek",
+    "za nieobecny oddział; złaczenie grup sala 213 - biologia"
+  ],
+  [
+    "Karolina Kosecka",
+    "5",
+    "5 A(1)",
+    "Złączenie grup",
+    "brak",
+    "złaczenie grup sala 217"
+  ],
+  [
+    "Karolina Kosecka",
+    "6",
+    "5 B(2)",
+    "104",
+    "H. Kulczewska",
+    "za nieobecny oddział; j. polski"
+  ],
+  [
+    "Karolina Kosecka",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "7",
+    "2 I",
+    "218",
+    "D. Wojtuń",
+    "za nieobecny oddział; j. polski"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "8",
+    "2 D",
+    "Uczniowie zwolnieni do domu",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "9",
+    "3 D",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Łabuńska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Sławomira Sędalska",
+    "6",
+    "2 B(2)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Sławomira Sędalska",
+    "7",
+    "2 B(2)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Sławomira Sędalska",
+    "8",
+    "Wychowanie fizyczne",
+    "Zajęcia Świetlicowe",
+    "brak",
+    "osoby nie uczęszczające na zajecia z Panem Tylickim zwolnione do domu; pozostałe osoby swietlica"
+  ],
+  [
+    "Sławomira Sędalska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Piotr Stachura",
+    "2",
+    "1 F",
+    "5",
+    "A. Grajek",
+    "za nieobecny oddział; biologia"
+  ],
+  [
+    "Piotr Stachura",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "2",
+    "1 I(1)",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "4",
+    "2 B(1)",
+    "Złączenie grup",
+    "brak",
+    "za nieobecny oddział; złaczenie grup sala 213 - biologia"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "5",
+    "2 F(2)",
+    "6",
+    "H. Kulczewska",
+    "za nieobecny oddział; j. polski"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "6",
+    "3 H(1)",
+    "6",
+    "A. Grajek",
+    "za nieobecny oddział; e_zdrowotna"
+  ],
+  [
+    "Agnieszka Szlachciak",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Informatyka1 Vacat",
+    "4",
+    "1 A",
+    "108",
+    "A. Dembczyńska",
+    "brak"
+  ],
+  [
+    "Informatyka1 Vacat",
+    "5",
+    "1 A",
+    "108",
+    "A. Dembczyńska",
+    "brak"
+  ],
+  [
+    "Informatyka1 Vacat",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Wójcik-Wasilewska",
+    "1",
+    "2 I(2)",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Katarzyna Wójcik-Wasilewska",
+    "2",
+    "2 F(2)",
+    "205",
+    "A. Sieracki",
+    "za nieobecny oddział;  syst.oper."
+  ],
+  [
+    "Katarzyna Wójcik-Wasilewska",
+    "brak",
+    "brak",
+    "brak",
+    "brak",
+    "brak"
+  ],
+  [
+    "Małgorzata Zelek",
+    "1",
+    "5 H",
+    "107",
+    "W. Hermanowski",
+    "za nieobecny oddział"
+  ],
+  [
+    "Małgorzata Zelek",
+    "2",
+    "5 B",
+    "Uczniowie przychodzą później",
+    "brak",
+    "brak"
+  ],
+  [
+    "Małgorzata Zelek",
+    "3",
+    "2 I",
+    "214",
+    "R. Śmidoda",
+    "wit. i ap. int z 2 h lek. oddział przychodzi na 3 h lek"
+  ],
+  [
+    "Małgorzata Zelek",
+    "5",
+    "3 F",
+    "107",
+    "M. Rybacka",
+    "za nieobecny oddział; e_zdrowotna"
+  ],
+  [
+    "Małgorzata Zelek",
+    "6",
+    "4 B",
+    "107",
+    "J. Czerniak",
+    "z piątu z 1 h lek."
+  ],
+  [
+    "Małgorzata Zelek",
+    "7",
+    "1 I",
+    "Bez konsekwencji (nieobecny oddział nauczyciela)",
+    "brak",
+    "brak"
+  ]
+]
